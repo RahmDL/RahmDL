@@ -1,86 +1,87 @@
 <div align="center">
 
-<img src=".github/assets/astral-header.svg" alt="RahmDL — Dream, Code, Create" width="100%"/>
-
-### ✦ Independent Developer · Android · Minecraft · Creative Technology
-
-*Turning curious ideas into things that work.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-RahmDL-18122B?style=for-the-badge&logo=github&logoColor=E9D5FF)](https://github.com/RahmDL)
-[![Profile](https://img.shields.io/badge/Profile-Astral%20Matte-6D28D9?style=for-the-badge&logo=星&logoColor=white)](https://github.com/RahmDL)
+<img src=".github/assets/astral-header.svg" width="100%" alt="RAHMDL — Developer, Builder, Curious by Nature"/>
 
 </div>
 
----
+## ✦ About
 
-## ◈ About
+Hi! I'm **Rahm Drei**, known as **RahmDL**. I'm a developer who enjoys creating projects, exploring new technologies, and bringing ideas to life. I mainly work on Android apps, native projects, and game-related experiments.
 
-Hey! I'm **RahmDL**. I enjoy exploring software development, experimenting with ideas, and building projects with their own identity.
+> ✦ *“Dream it. Build it. Make it real.”*
 
-- 📱 Interested in Android development and mobile-first experiences.
-- 🧩 Exploring Rust and native application architecture.
-- 🎮 Interested in Minecraft modding and game-related projects.
-- 🌌 Drawn to thoughtful interfaces, creative tools, and performance-minded engineering.
-- 🛠️ I like understanding how things work—not just making them look finished.
+## 🚀 Currently exploring
 
-## ◈ Current focus
+<div align="left">
+
+![Rust](https://img.shields.io/badge/Rust-21152E?style=for-the-badge&logo=rust&logoColor=F4A261)
+![Kotlin](https://img.shields.io/badge/Kotlin-21152E?style=for-the-badge&logo=kotlin&logoColor=C4A1FF)
+![Android Development](https://img.shields.io/badge/Android_Development-21152E?style=for-the-badge&logo=android&logoColor=8BE0A1)
+![Game Development](https://img.shields.io/badge/Game_Development-21152E?style=for-the-badge&logo=gamepad&logoColor=C4A1FF)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-21152E?style=for-the-badge&logo=figma&logoColor=F0ABFC)
+![Open Source](https://img.shields.io/badge/Open_Source-21152E?style=for-the-badge&logo=github&logoColor=E9D5FF)
+
+</div>
+
+## ⌘ Tech stack
+
+<div align="left">
+
+![Rust](https://img.shields.io/badge/Rust-171321?style=for-the-badge&logo=rust&logoColor=F4A261)
+![Kotlin](https://img.shields.io/badge/Kotlin-171321?style=for-the-badge&logo=kotlin&logoColor=C4A1FF)
+![Java](https://img.shields.io/badge/Java-171321?style=for-the-badge&logo=openjdk&logoColor=F0A66E)
+![C++](https://img.shields.io/badge/C%2B%2B-171321?style=for-the-badge&logo=cplusplus&logoColor=83B9FF)
+![Python](https://img.shields.io/badge/Python-171321?style=for-the-badge&logo=python&logoColor=FFE08A)
+![Linux](https://img.shields.io/badge/Linux-171321?style=for-the-badge&logo=linux&logoColor=E9D5FF)
+
+</div>
+
+## 📁 Selected projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ✧ Astryx's Native Games
+### ✦ AstryxNativeGames
 
-A concept for a modern Android game library focused on native game ports.
+A modern native gaming platform concept for Android.
 
-**Current stage:** early planning and technical research.
+[View repository](https://github.com/RahmDL/AstryxNativeGames)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ⌘ Learning & experimenting
+### ♫ MusicAstral
 
-Exploring Rust, Android integration, graphics APIs, and practical development workflows.
+A music player project with an Astral-inspired design.
 
-**Approach:** research first, build carefully, iterate often.
+[View repository](https://github.com/RahmDL/MusicAstral-Source_and_Build)
+
+</td>
+<td width="33%" valign="top">
+
+### ◉ AstralCamera
+
+An Android camera project focused on a custom camera experience.
+
+[Explore my repositories](https://github.com/RahmDL?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-## ◈ Tools & technologies
+<div align="right">
 
-<div align="center">
-
-![Rust](https://img.shields.io/badge/Rust-171717?style=for-the-badge&logo=rust&logoColor=E9D5FF)
-![Kotlin](https://img.shields.io/badge/Kotlin-27213B?style=for-the-badge&logo=kotlin&logoColor=C4B5FD)
-![Android](https://img.shields.io/badge/Android-172B24?style=for-the-badge&logo=android&logoColor=8BE0A1)
-![Git](https://img.shields.io/badge/Git-2B1717?style=for-the-badge&logo=git&logoColor=FF9B78)
-![GitHub](https://img.shields.io/badge/GitHub-18122B?style=for-the-badge&logo=github&logoColor=E9D5FF)
-![Linux](https://img.shields.io/badge/Linux-28251A?style=for-the-badge&logo=linux&logoColor=FDE68A)
-![Gradle](https://img.shields.io/badge/Gradle-182A2B?style=for-the-badge&logo=gradle&logoColor=9FE3D0)
+[**View all repositories →**](https://github.com/RahmDL?tab=repositories)
 
 </div>
 
-## ◈ GitHub overview
+---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RahmDL&show_icons=true&hide_border=true&bg_color=0D0A18&title_color=C4A1FF&text_color=D8CCF5&icon_color=A78BFA&ring_color=8B5CF6" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahmDL&layout=compact&hide_border=true&bg_color=0D0A18&title_color=C4A1FF&text_color=D8CCF5" alt="Most used languages"/>
+### ✧ Dream it. Build it. Make it real.
 
-</div>
-
-## ◈ A little philosophy
-
-> Don't build just to finish. Build to understand, improve, and make something worth using.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17102F,50:4C1D95,100:17102F&height=2&section=footer" width="100%"/>
-
-**✦ BETTER THINGS ARE COMING ✦**
-
-<sub>Made with curiosity, persistence, and a little cosmic inspiration.</sub>
+<sub>Designed with an Astral touch · Built through curiosity and iteration</sub>
 
 </div>
