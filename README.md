@@ -8,26 +8,38 @@
 
 Hey, I'm **Rahm Drei**, or **RahmDL** here on GitHub.
 
-I like making things, taking ideas apart to see how they work, and trying out tools I haven't used before. Most of what I work on is related to Android, games, or just experimenting with something I find interesting.
+I like making things, taking ideas apart to see how they work, and trying out tools I haven't used before. Most of my interests are around Android, games, and experimenting with new ways to build things.
 
-I'm still learning as I go. Some projects take a while, some get put on hold, and some turn into something completely different. That's part of the fun.
+I'm still learning as I go. Some projects take a while, some get put on hold, and sometimes I end up changing direction. That's part of the process.
 
 > “Dream it. Build it. Make it real.”
 
 ## What I'm into lately
 
-- Android app development
-- Learning and experimenting with Rust
+- Android development
 - Native apps and performance
 - Game development and Minecraft projects
-- UI design (especially dark themes and purple accents)
+- UI design, especially dark themes and purple accents
 
-## Tools I use and explore
+## Languages I'm learning & revisiting
+
+These are languages I'm currently learning, practicing, or coming back to. Still a work in progress.
 
 <div align="left">
 
 ![Rust](https://img.shields.io/badge/Rust-21152E?style=flat-square&logo=rust&logoColor=F4A261)
 ![Kotlin](https://img.shields.io/badge/Kotlin-21152E?style=flat-square&logo=kotlin&logoColor=C4A1FF)
+![Java](https://img.shields.io/badge/Java-21152E?style=flat-square&logo=openjdk&logoColor=F0A66E)
+![C](https://img.shields.io/badge/C-21152E?style=flat-square&logo=c&logoColor=9BCBFF)
+![C++](https://img.shields.io/badge/C%2B%2B-21152E?style=flat-square&logo=cplusplus&logoColor=83B9FF)
+![Python](https://img.shields.io/badge/Python-21152E?style=flat-square&logo=python&logoColor=FFE08A)
+
+</div>
+
+## Tools I use
+
+<div align="left">
+
 ![Android](https://img.shields.io/badge/Android-21152E?style=flat-square&logo=android&logoColor=8BE0A1)
 ![Git](https://img.shields.io/badge/Git-21152E?style=flat-square&logo=git&logoColor=FF9B78)
 ![GitHub](https://img.shields.io/badge/GitHub-21152E?style=flat-square&logo=github&logoColor=E9D5FF)
@@ -35,39 +47,13 @@ I'm still learning as I go. Some projects take a while, some get put on hold, an
 
 </div>
 
-## A few projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
+## One project I'm focused on
 
 ### AstryxNativeGames
 
-A project idea for an Android gaming platform. Right now, I'm working through the research and figuring out the app itself before getting into game ports.
+A project idea for an Android gaming platform. I'm currently researching the technical side and figuring out the app itself before getting into game ports.
 
-[Repository](https://github.com/RahmDL/AstryxNativeGames)
-
-</td>
-<td width="33%" valign="top">
-
-### MusicAstral
-
-An Android music-player project. It's on hold for now, but it's still one of the projects I've enjoyed working on.
-
-[Repository](https://github.com/RahmDL/MusicAstral-Source_and_Build)
-
-</td>
-<td width="33%" valign="top">
-
-### AstralCamera
-
-A camera app experiment where I explored custom camera controls and a more modern interface.
-
-[My repositories](https://github.com/RahmDL?tab=repositories)
-
-</td>
-</tr>
-</table>
+[Check out the repository](https://github.com/RahmDL/AstryxNativeGames)
 
 ## Find me
 
@@ -77,6 +63,6 @@ A camera app experiment where I explored custom camera controls and a more moder
 
 <div align="center">
 
-<sub>Just a person learning, building, breaking things, and trying again.</sub>
+<sub>Still learning, still building, and figuring things out one project at a time.</sub>
 
 </div>
