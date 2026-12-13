@@ -1,36 +1,8 @@
-<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080713"/><stop offset=".52" stop-color="#17102F"/><stop offset="1" stop-color="#080713"/></linearGradient>
-    <radialGradient id="nebula"><stop stop-color="#A855F7" stop-opacity=".55"/><stop offset=".48" stop-color="#6D28D9" stop-opacity=".2"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/></radialGradient>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F5F0FF"/><stop offset=".52" stop-color="#C4A1FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
-  <ellipse cx="780" cy="185" rx="440" ry="230" fill="url(#nebula)"/>
-  <g fill="#E9D5FF">
-    <circle cx="82" cy="70" r="1.8"><animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/></circle>
-    <circle cx="202" cy="280" r="1.4"><animate attributeName="opacity" values="1;.2;1" dur="4.1s" repeatCount="indefinite"/></circle>
-    <circle cx="390" cy="55" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="590" cy="300" r="1.8"><animate attributeName="opacity" values=".3;1;.3" dur="3.7s" repeatCount="indefinite"/></circle>
-    <circle cx="1040" cy="65" r="1.5"><animate attributeName="opacity" values="1;.25;1" dur="3.1s" repeatCount="indefinite"/></circle>
-    <circle cx="1110" cy="245" r="1.7"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle>
-    <circle cx="900" cy="320" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="3.3s" repeatCount="indefinite"/></circle>
-  </g>
-  <g opacity=".55" stroke="#A78BFA">
-    <ellipse cx="865" cy="180" rx="245" ry="78" transform="rotate(-19 865 180)" stroke-width="1.4"/>
-    <ellipse cx="865" cy="180" rx="285" ry="104" transform="rotate(-19 865 180)" stroke-opacity=".35"/>
-  </g>
-  <circle cx="865" cy="180" r="84" fill="#6D28D9" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".6"/>
-  <circle cx="865" cy="180" r="62" fill="url(#nebula)" filter="url(#glow)"/>
-  <circle cx="865" cy="180" r="7" fill="#E9D5FF" filter="url(#glow)"/>
-  <g filter="url(#glow)" fill="#C4B5FD">
-    <path d="M1080 110v28m-14-14h28" stroke="#C4B5FD" stroke-width="2"/>
-    <path d="M680 260v22m-11-11h22" stroke="#C4B5FD" stroke-width="1.5"/>
-  </g>
-  <text x="76" y="145" fill="url(#title)" font-family="Segoe UI,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-2">RahmDL</text>
-  <text x="80" y="190" fill="#D8CCF5" font-family="Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="5">DREAM  •  CODE  •  CREATE</text>
-  <path d="M80 222H420" stroke="#8B5CF6" stroke-opacity=".8"/>
-  <text x="80" y="260" fill="#B9A7DC" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="2">BUILDING IDEAS INTO REALITY</text>
-  <text x="80" y="310" fill="#8B7AAE" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">INDEPENDENT DEVELOPER  /  ANDROID  /  OPEN SOURCE</text>
-  <g opacity=".8"><circle cx="1130" cy="45" r="24" fill="#8B5CF6" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".5"/></g>
-</svg>
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070611"/><stop offset=".48" stop-color="#160D32"/><stop offset="1" stop-color="#080611"/></linearGradient><radialGradient id="glow"><stop stop-color="#9B4DFF" stop-opacity=".65"/><stop offset=".55" stop-color="#6325C8" stop-opacity=".18"/><stop offset="1" stop-color="#351064" stop-opacity="0"/></radialGradient><linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#A855F7" stop-opacity=".8"/><stop offset="1" stop-color="#21103D" stop-opacity="0"/></linearGradient><linearGradient id="type" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D8B4FE"/><stop offset=".5" stop-color="#F5E9FF"/><stop offset="1" stop-color="#A78BFA"/></linearGradient><filter id="shine"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="300" fill="url(#space)"/><ellipse cx="640" cy="170" rx="520" ry="230" fill="url(#glow)"/>
+<g opacity=".5" stroke="#9D6BFF" stroke-width="1.5"><ellipse cx="650" cy="150" rx="470" ry="100" transform="rotate(-7 650 150)"/><ellipse cx="650" cy="150" rx="390" ry="68" transform="rotate(-7 650 150)" stroke-opacity=".45"/></g>
+<g fill="#E9D5FF"><circle cx="92" cy="54" r="1.6"/><circle cx="190" cy="130" r="1.2"/><circle cx="300" cy="38" r="1.7"/><circle cx="430" cy="95" r="1.2"/><circle cx="520" cy="28" r="1.4"/><circle cx="760" cy="45" r="1.5"/><circle cx="930" cy="80" r="1.3"/><circle cx="1080" cy="38" r="1.7"/><circle cx="1130" cy="170" r="1.4"/><circle cx="1000" cy="230" r="1.2"/><circle cx="160" cy="230" r="1.3"/></g>
+<g filter="url(#shine)"><circle cx="205" cy="95" r="38" fill="#251044" stroke="#A78BFA" stroke-opacity=".65"/><circle cx="1000" cy="88" r="54" fill="#1C1036" stroke="#A78BFA" stroke-opacity=".55"/><path d="M650 22v38m-19-19h38" stroke="#E9D5FF" stroke-width="2"/></g>
+<ellipse cx="610" cy="330" rx="650" ry="145" fill="#160B2B"/><path d="M0 285C170 235 265 270 410 252C560 232 690 268 820 245C960 220 1080 250 1200 220V300H0Z" fill="url(#horizon)" opacity=".8"/><path d="M0 285C170 235 265 270 410 252C560 232 690 268 820 245C960 220 1080 250 1200 220" stroke="#A855F7" stroke-opacity=".75" stroke-width="2" filter="url(#shine)"/>
+<text x="600" y="145" text-anchor="middle" fill="url(#type)" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="15">RAHMDL</text><path d="M250 170H420M780 170H950" stroke="#A78BFA" stroke-opacity=".8"/><text x="600" y="201" text-anchor="middle" fill="#C4A7E8" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="4">DEVELOPER  •  BUILDER  •  CURIOUS BY NATURE</text></svg>
